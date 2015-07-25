@@ -9,7 +9,7 @@ docker run --name autograder-postgres -e POSTGRES_PASSWORD=mysecretpassword -p 5
 
 ### To stop the database
 <pre>
-docker kill autograder-postgres
+docker stop autograder-postgres
 </pre>
 
 ### To restart the database
